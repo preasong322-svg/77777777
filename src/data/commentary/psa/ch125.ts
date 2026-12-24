@@ -1,0 +1,10 @@
+import { VerseCommentary } from '../../../types'
+
+/** 诗篇 第 125 篇 逐节精写（125:1–125:5，共 5 节） */
+export const PSA_CH125_COMMENTARY: VerseCommentary[] = [
+  { chapter: 125, verse: 1, coreMeaning: '倚靠耶和华的如锡安山永不动摇', plainExplanation: '站在耶路撒冷的高处环望四周，我由衷地赞叹：凡是真心倚靠耶和华的人，就像脚下这座巍峨的锡安山一样——任凭风雨雷电，永远也不会动摇！', context: '历史背景：第 125 篇以耶路撒冷独特的地理地形——稳固的锡安山与环抱的群山——描绘神永不改变的保护。', theology: '信徒的稳固不是因为自己强壮，而是因为扎根在永不动摇的神身上。', crossRefs: [{ ref: '诗 46:5', bookCode: 'PSA', chapter: 46, verse: 5, summary: '神在其中，城必不动摇。' }], application: '风大时别慌，记住你脚下站着的是“锡安山”。', deepStudy: '感情剖析：稳重如山、安如磐石的笃定！' },
+  { chapter: 125, verse: 2, coreMeaning: '众山围绕耶路撒冷，神照样围绕百姓', plainExplanation: '看啊，连绵的群山怎样日夜环抱着耶路撒冷城，耶和华也照样四面环抱着祂亲爱的百姓——从今时起，直到永永远远！', context: '历史背景：耶路撒冷四围被橄榄山等群山天然环护，成为神子民最直观的安全感象征。', theology: '“围绕”是全方位的立体保护——前后左右都被神的爱紧紧拥抱。', crossRefs: [{ ref: '亚 2:5', bookCode: 'ZEC', chapter: 2, verse: 5, summary: '我要作耶路撒冷四围的火城。' }], application: '闭上眼想象一下：此刻你正像耶路撒冷一样被神温柔地四面环抱。', deepStudy: '感情剖析：无比治愈的温暖安全感！' },
+  { chapter: 125, verse: 3, coreMeaning: '恶人的杖不常落在义人分上', plainExplanation: '恶人耀武扬威的权杖绝不会永远压在义人的头顶上——因为神懂得我们的承受极限，免得义人在太久的折磨里绝望伸手作恶！', context: '历史背景：何等体恤人性的真理——神从不给你的重担超过你能承受的限度（林前 10:13）。', theology: '神的延迟从不是冷漠，祂精准计算着你所能承受的每一寸时间。', crossRefs: [{ ref: '林前 10:13', bookCode: '1CO', chapter: 10, verse: 13, summary: '神是信实的，必不叫你们受试探过于所能受的。' }], application: '若觉得压得快扛不住了，相信恶人的杖很快就要被撤走。', deepStudy: '感情剖析：被神深深体恤了解的安慰！' },
+  { chapter: 125, verse: 4, coreMeaning: '求善待为善与心里正直的人', plainExplanation: '耶和华啊，请你温柔地善待那些默默坚持行善、以及内心始终保持正直单纯的人吧！', context: '历史背景：呼求神不忘记每一个在暗处坚守良善的普通人。', theology: '行善与正直的道路或许安静，但神必亲自善待你。', crossRefs: [{ ref: '加 6:9', bookCode: 'GAL', chapter: 6, verse: 9, summary: '我们行善，不可丧志。' }], application: '继续做一个心里正直的人，即使暂时没人鼓掌。', deepStudy: '感情剖析：温厚善良的祝祷。' },
+  { chapter: 125, verse: 5, coreMeaning: '偏行弯曲者受刑，愿平安归以色列', plainExplanation: '至于那些明知故犯、故意偏行弯曲邪路的人，耶和华必把他们与作恶者一同带出受刑。而对于所有忠信归家的人——愿平安深深归于以色列！', context: '历史背景：以经典祝福“愿平安归于以色列”（Shalom al Yisrael）利落收尾。', theology: '守正得平安，偏行归虚空。', crossRefs: [{ ref: '加 6:16', bookCode: 'GAL', chapter: 6, verse: 16, summary: '愿平安怜悯加给他们，和神的以色列民。' }], application: '在心里领受这句古老而温暖的祝福：“愿平安归于你！”', deepStudy: '感情剖析：清爽圆满，在平安的余音中结束。' },
+]

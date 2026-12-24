@@ -1,0 +1,319 @@
+{
+  "testament": "NT",
+  "nameZh": "新约全书",
+  "totalBooks": 27,
+  "totalChapters": 260,
+  "totalVersesZh": 7958,
+  "totalVersesEn": 7953,
+  "translations": {
+    "zh": {
+      "id": "cuv-s",
+      "name": "和合本（简体）",
+      "source": "getbible.net v2 cus (Public Domain)"
+    },
+    "en": {
+      "id": "web",
+      "name": "World English Bible",
+      "source": "eBible.org engwebp (Public Domain)"
+    }
+  },
+  "books": [
+    {
+      "bookNumber": 40,
+      "bookCode": "MAT",
+      "bookNameZh": "马太福音",
+      "bookNameEn": "Matthew",
+      "shortNameZh": "太",
+      "category": "福音书",
+      "totalChapters": 28,
+      "totalVersesZh": 1071,
+      "totalVersesEn": 1071
+    },
+    {
+      "bookNumber": 41,
+      "bookCode": "MRK",
+      "bookNameZh": "马可福音",
+      "bookNameEn": "Mark",
+      "shortNameZh": "可",
+      "category": "福音书",
+      "totalChapters": 16,
+      "totalVersesZh": 678,
+      "totalVersesEn": 678
+    },
+    {
+      "bookNumber": 42,
+      "bookCode": "LUK",
+      "bookNameZh": "路加福音",
+      "bookNameEn": "Luke",
+      "shortNameZh": "路",
+      "category": "福音书",
+      "totalChapters": 24,
+      "totalVersesZh": 1151,
+      "totalVersesEn": 1150
+    },
+    {
+      "bookNumber": 43,
+      "bookCode": "JHN",
+      "bookNameZh": "约翰福音",
+      "bookNameEn": "John",
+      "shortNameZh": "约",
+      "category": "福音书",
+      "totalChapters": 21,
+      "totalVersesZh": 878,
+      "totalVersesEn": 879
+    },
+    {
+      "bookNumber": 44,
+      "bookCode": "ACT",
+      "bookNameZh": "使徒行传",
+      "bookNameEn": "Acts",
+      "shortNameZh": "徒",
+      "category": "教会历史",
+      "totalChapters": 28,
+      "totalVersesZh": 1007,
+      "totalVersesEn": 1004
+    },
+    {
+      "bookNumber": 45,
+      "bookCode": "ROM",
+      "bookNameZh": "罗马书",
+      "bookNameEn": "Romans",
+      "shortNameZh": "罗",
+      "category": "保罗书信",
+      "totalChapters": 16,
+      "totalVersesZh": 433,
+      "totalVersesEn": 433
+    },
+    {
+      "bookNumber": 46,
+      "bookCode": "1CO",
+      "bookNameZh": "哥林多前书",
+      "bookNameEn": "1 Corinthians",
+      "shortNameZh": "林前",
+      "category": "保罗书信",
+      "totalChapters": 16,
+      "totalVersesZh": 437,
+      "totalVersesEn": 437
+    },
+    {
+      "bookNumber": 47,
+      "bookCode": "2CO",
+      "bookNameZh": "哥林多后书",
+      "bookNameEn": "2 Corinthians",
+      "shortNameZh": "林后",
+      "category": "保罗书信",
+      "totalChapters": 13,
+      "totalVersesZh": 257,
+      "totalVersesEn": 257
+    },
+    {
+      "bookNumber": 48,
+      "bookCode": "GAL",
+      "bookNameZh": "加拉太书",
+      "bookNameEn": "Galatians",
+      "shortNameZh": "加",
+      "category": "保罗书信",
+      "totalChapters": 6,
+      "totalVersesZh": 149,
+      "totalVersesEn": 149
+    },
+    {
+      "bookNumber": 49,
+      "bookCode": "EPH",
+      "bookNameZh": "以弗所书",
+      "bookNameEn": "Ephesians",
+      "shortNameZh": "弗",
+      "category": "保罗书信",
+      "totalChapters": 6,
+      "totalVersesZh": 155,
+      "totalVersesEn": 155
+    },
+    {
+      "bookNumber": 50,
+      "bookCode": "PHP",
+      "bookNameZh": "腓立比书",
+      "bookNameEn": "Philippians",
+      "shortNameZh": "腓",
+      "category": "保罗书信",
+      "totalChapters": 4,
+      "totalVersesZh": 104,
+      "totalVersesEn": 104
+    },
+    {
+      "bookNumber": 51,
+      "bookCode": "COL",
+      "bookNameZh": "歌罗西书",
+      "bookNameEn": "Colossians",
+      "shortNameZh": "西",
+      "category": "保罗书信",
+      "totalChapters": 4,
+      "totalVersesZh": 95,
+      "totalVersesEn": 95
+    },
+    {
+      "bookNumber": 52,
+      "bookCode": "1TH",
+      "bookNameZh": "帖撒罗尼迦前书",
+      "bookNameEn": "1 Thessalonians",
+      "shortNameZh": "帖前",
+      "category": "保罗书信",
+      "totalChapters": 5,
+      "totalVersesZh": 89,
+      "totalVersesEn": 89
+    },
+    {
+      "bookNumber": 53,
+      "bookCode": "2TH",
+      "bookNameZh": "帖撒罗尼迦后书",
+      "bookNameEn": "2 Thessalonians",
+      "shortNameZh": "帖后",
+      "category": "保罗书信",
+      "totalChapters": 3,
+      "totalVersesZh": 47,
+      "totalVersesEn": 47
+    },
+    {
+      "bookNumber": 54,
+      "bookCode": "1TI",
+      "bookNameZh": "提摩太前书",
+      "bookNameEn": "1 Timothy",
+      "shortNameZh": "提前",
+      "category": "保罗书信",
+      "totalChapters": 6,
+      "totalVersesZh": 113,
+      "totalVersesEn": 113
+    },
+    {
+      "bookNumber": 55,
+      "bookCode": "2TI",
+      "bookNameZh": "提摩太后书",
+      "bookNameEn": "2 Timothy",
+      "shortNameZh": "提后",
+      "category": "保罗书信",
+      "totalChapters": 4,
+      "totalVersesZh": 83,
+      "totalVersesEn": 83
+    },
+    {
+      "bookNumber": 56,
+      "bookCode": "TIT",
+      "bookNameZh": "提多书",
+      "bookNameEn": "Titus",
+      "shortNameZh": "多",
+      "category": "保罗书信",
+      "totalChapters": 3,
+      "totalVersesZh": 46,
+      "totalVersesEn": 46
+    },
+    {
+      "bookNumber": 57,
+      "bookCode": "PHM",
+      "bookNameZh": "腓利门书",
+      "bookNameEn": "Philemon",
+      "shortNameZh": "门",
+      "category": "保罗书信",
+      "totalChapters": 1,
+      "totalVersesZh": 25,
+      "totalVersesEn": 25
+    },
+    {
+      "bookNumber": 58,
+      "bookCode": "HEB",
+      "bookNameZh": "希伯来书",
+      "bookNameEn": "Hebrews",
+      "shortNameZh": "来",
+      "category": "普通书信",
+      "totalChapters": 13,
+      "totalVersesZh": 303,
+      "totalVersesEn": 303
+    },
+    {
+      "bookNumber": 59,
+      "bookCode": "JAS",
+      "bookNameZh": "雅各书",
+      "bookNameEn": "James",
+      "shortNameZh": "雅",
+      "category": "普通书信",
+      "totalChapters": 5,
+      "totalVersesZh": 108,
+      "totalVersesEn": 108
+    },
+    {
+      "bookNumber": 60,
+      "bookCode": "1PE",
+      "bookNameZh": "彼得前书",
+      "bookNameEn": "1 Peter",
+      "shortNameZh": "彼前",
+      "category": "普通书信",
+      "totalChapters": 5,
+      "totalVersesZh": 105,
+      "totalVersesEn": 105
+    },
+    {
+      "bookNumber": 61,
+      "bookCode": "2PE",
+      "bookNameZh": "彼得后书",
+      "bookNameEn": "2 Peter",
+      "shortNameZh": "彼后",
+      "category": "普通书信",
+      "totalChapters": 3,
+      "totalVersesZh": 61,
+      "totalVersesEn": 61
+    },
+    {
+      "bookNumber": 62,
+      "bookCode": "1JN",
+      "bookNameZh": "约翰一书",
+      "bookNameEn": "1 John",
+      "shortNameZh": "约一",
+      "category": "普通书信",
+      "totalChapters": 5,
+      "totalVersesZh": 105,
+      "totalVersesEn": 105
+    },
+    {
+      "bookNumber": 63,
+      "bookCode": "2JN",
+      "bookNameZh": "约翰二书",
+      "bookNameEn": "2 John",
+      "shortNameZh": "约二",
+      "category": "普通书信",
+      "totalChapters": 1,
+      "totalVersesZh": 13,
+      "totalVersesEn": 13
+    },
+    {
+      "bookNumber": 64,
+      "bookCode": "3JN",
+      "bookNameZh": "约翰三书",
+      "bookNameEn": "3 John",
+      "shortNameZh": "约三",
+      "category": "普通书信",
+      "totalChapters": 1,
+      "totalVersesZh": 15,
+      "totalVersesEn": 14
+    },
+    {
+      "bookNumber": 65,
+      "bookCode": "JUD",
+      "bookNameZh": "犹大书",
+      "bookNameEn": "Jude",
+      "shortNameZh": "犹",
+      "category": "普通书信",
+      "totalChapters": 1,
+      "totalVersesZh": 25,
+      "totalVersesEn": 25
+    },
+    {
+      "bookNumber": 66,
+      "bookCode": "REV",
+      "bookNameZh": "启示录",
+      "bookNameEn": "Revelation",
+      "shortNameZh": "启",
+      "category": "预言启示",
+      "totalChapters": 22,
+      "totalVersesZh": 405,
+      "totalVersesEn": 404
+    }
+  ]
+}

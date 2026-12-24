@@ -1,0 +1,12 @@
+import { VerseCommentary } from '../../../types'
+
+/** 耶利米书 第 47 章 逐节精写（47:1–47:7，共 7 节） */
+export const JER_CH47_COMMENTARY: VerseCommentary[] = [
+  { chapter: 47, verse: 1, coreMeaning: '论非利士人的简短震撼预言', plainExplanation: '在埃及大军被重创前后，海岸宿敌非利士诸城也难逃北方巴比伦大军的洪流冲击。', context: '历史背景：非利士五城（迦萨、亚实基伦等）夹在埃及与巴比伦两大强权之间。', theology: '再强盛的沿海强邻，也无法靠地理优势躲过神掌管的历史。', crossRefs: [{ ref: '摩 1:6', bookCode: 'AMO', chapter: 1, verse: 6, summary: '论迦萨。' }], application: '不依靠暂时的地理或物质优势，单单倚靠主。', deepStudy: '感情剖析：紧凑开篇。' },
+  { chapter: 47, verse: 2, coreMeaning: '“有水从北方发起，成为涨溢的河”', plainExplanation: '如同汹涌洪水席卷海岸平原，战车轰鸣声令昔日强悍的非利士人惊惶失措。', context: '历史背景：尼布甲尼撒果然于前 604 年挥军横扫非利士海岸。', theology: '神能调动如潮水般的历史大势。', crossRefs: [{ ref: '赛 8:7', bookCode: 'ISA', chapter: 8, verse: 7, summary: '如大河猛涨的河水。' }], application: '在时代潮水面前稳稳站立在主磐石上。', deepStudy: '感情剖析：洪流奔涌。' },
+  { chapter: 47, verse: 3, coreMeaning: '惊恐时刻甚至连父亲也顾不上回头救儿女', plainExplanation: '战火最残酷的真实写照：惊吓令本能崩塌。', context: '历史背景：和平安宁有多么珍贵！', theology: '珍惜并感恩今天和平安全的家园与亲情。', crossRefs: [{ ref: '哀 4:3', bookCode: 'LAM', chapter: 4, verse: 3, summary: '野狗尚且把奶哺其子。' }], application: '为今天依然能平安拥抱家人献上感恩！', deepStudy: '感情剖析：凄惨警世。' },
+  { chapter: 47, verse: 4, coreMeaning: '推罗、西顿等海上贸易盟友也自顾不暇', plainExplanation: '昔日互为依托的商业联盟，危难时刻谁也救不了谁！', context: '历史背景：迦斐托（克里特岛）乃非利士人远祖故地。', theology: '人间盟友总有爱莫能助的时候，唯有主耶稣永不失手。', crossRefs: [{ ref: '摩 9:7', bookCode: 'AMO', chapter: 9, verse: 7, summary: '我岂不是领非利士人出迦斐托？' }], application: '把最终的安全感放在耶稣身上。', deepStudy: '感情剖析：孤立无援。' },
+  { chapter: 47, verse: 5, coreMeaning: '迦萨光头哀悼、亚实基伦寂静无声', plainExplanation: '繁华港口转瞬鸦雀无声，充满苍凉感。', context: '历史背景：古代近东丧葬哀悼习俗。', theology: '世间喧嚣繁华如过眼云烟。', crossRefs: [{ ref: '赛 15:2', bookCode: 'ISA', chapter: 15, verse: 2, summary: '各人头上光秃。' }], application: '温柔珍惜并投资于永恒不衰的善与爱。', deepStudy: '感情剖析：寂寥悲歌。' },
+  { chapter: 47, verse: 6, coreMeaning: '诗意哀叹：“耶和华的刀剑哪，你何时才安静？”', plainExplanation: '先知替满目疮痍的大地发出一声充满悲悯的轻问：“刀剑啊，什么时候才能收进鞘里歇一歇呢？”', context: '历史背景：即便面对以色列多年的宿敌非利士人，耶利米的心肠依然柔软充满怜悯！', theology: '天父与祂的真先知，从不为任何民族的受苦幸灾乐祸！', crossRefs: [{ ref: '耶 48:31', bookCode: 'JER', chapter: 48, verse: 31, summary: '因此我要为摩押哀号。' }], application: '为世界上一切仍在战火里的无辜人民温柔祷告和平！', deepStudy: '感情剖析：悲悯叹息。' },
+  { chapter: 47, verse: 7, coreMeaning: '“祂既吩咐它，它怎能安静呢？”', plainExplanation: '全章沉静落音：刀剑何时止息，全在公义主宰的时间表里。', context: '历史背景：无缝衔接下一章论摩押的长诗 `ch48`。', theology: '信靠主既掌管风暴，也亲手命令风暴何时停息！', crossRefs: [{ ref: '可 4:39', bookCode: 'MRK', chapter: 4, verse: 39, summary: '住了吧！静了吧！' }], application: '满怀信心盼望和平之主终将向全世界说：“住了吧！静了吧！”', deepStudy: '感情剖析：敬畏静默。' },
+]

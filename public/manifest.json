@@ -1,0 +1,26 @@
+{
+  "name": "Bible Insight · 圣经研读",
+  "short_name": "Bible Insight",
+  "description": "面向中文信徒、小组带领者与牧者的专业圣经中英双语研读与基督教史工具（和合本 + WEB，已上线新约 27 卷与旧约 8 卷：创、出、利、民、申、书、士、得）",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF7F2",
+  "theme_color": "#7D4E2A",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

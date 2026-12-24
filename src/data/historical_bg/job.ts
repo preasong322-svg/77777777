@@ -1,0 +1,51 @@
+import type { HistoricalBgPericope } from '../../types'
+
+/** 约伯记 全 42 章历史文化背景 */
+const data: HistoricalBgPericope[] = [
+  { chapter: 1, verseStart: 1, verseEnd: 22, label: '伯 1:1–22 · 义人约伯遭遇首轮惨烈试炼', text: '乌斯地完全正直敬畏神的约伯在天庭许可下瞬间失尽家产儿女，仍俯伏称颂耶和华。' },
+  { chapter: 2, verseStart: 1, verseEnd: 13, label: '伯 2:1–13 · 毒疮加身与三友静默七日', text: '约伯全身生毒疮绝不犯罪失言，三友以利法、比勒达、琐法同坐尘灰静默七日同哀。' },
+  { chapter: 3, verseStart: 1, verseEnd: 26, label: '伯 3:1–26 · 约伯痛苦哀鸣诅咒生日', text: '绝境中约伯打破沉默发出痛彻心扉之哀诗，宁愿从未出生亦不想承受无尽苦楚。' },
+  { chapter: 4, verseStart: 1, verseEnd: 21, label: '伯 4:1–21 · 以利法初言：因果报应论', text: '以利法凭神秘经历提出传统报应神学，暗指约伯受苦必然源自隐秘罪行。' },
+  { chapter: 5, verseStart: 1, verseEnd: 27, label: '伯 5:1–27 · 以利法续言：管教与劝降', text: '以利法劝约伯欣然接受管教回转寻求神，虽有真理片断却错用在义人约伯身上。' },
+  { chapter: 6, verseStart: 1, verseEnd: 30, label: '伯 6:1–30 · 约伯泣诉渴望真实怜悯', text: '约伯反驳朋友冷酷指责，痛陈自己并非石头铜铁，只盼朋友以慈爱相待。' },
+  { chapter: 7, verseStart: 1, verseEnd: 21, label: '伯 7:1–21 · 约伯向神直呼求释重担', text: '约伯将哀叹转向神本人，质疑为何紧盯脆弱如云烟的人不放。' },
+  { chapter: 8, verseStart: 1, verseEnd: 22, label: '伯 8:1–22 · 比勒达初言：援引古训施压', text: '比勒达冷酷暗示约伯儿女因罪遭祸，坚持神公义绝不屈枉正直人。' },
+  { chapter: 9, verseStart: 1, verseEnd: 35, label: '伯 9:1–35 · 约伯渴望“听讼的中保”', text: '约伯深知神威严无限人无法强辩，呼唤一位能两手搭在神人之间的中保（直指基督！）。' },
+  { chapter: 10, verseStart: 1, verseEnd: 22, label: '伯 10:1–22 · 约伯诉请神忆念受造之手', text: '约伯提醒神自己乃祂亲手精巧塑造，恳求神不要以仇敌待祂手中之工。' },
+  { chapter: 11, verseStart: 1, verseEnd: 20, label: '伯 11:1–20 · 琐法初言：严厉定罪斥责', text: '三友中最激烈之琐法断言约伯隐瞒大罪，命令他迅速除罪即可重见光明。' },
+  { chapter: 12, verseStart: 1, verseEnd: 25, label: '伯 12:1–25 · 约伯讽刺三友自诩独占智慧', text: '约伯以冷峻讽刺驳斥朋友狭隘眼界，指出神主权远超浅薄的赏善罚恶公式。' },
+  { chapter: 13, verseStart: 1, verseEnd: 28, label: '伯 13:1–28 · “祂必杀我，我虽无指望……”', text: '约伯斥责三友用谎言为神辩护，宣誓即便神杀自己也要在神面前诉明正直。' },
+  { chapter: 14, verseStart: 1, verseEnd: 22, label: '伯 14:1–22 · 人生短暂如花却盼望“藏在阴间”', text: '约伯哀叹生命脆弱短促，在绝望深处闪现盼望神有朝一日再召回他之微光。' },
+  { chapter: 15, verseStart: 1, verseEnd: 35, label: '伯 15:1–35 · 以利法二言：控告约伯狂妄', text: '以利法指控约伯自高蔑视神慰藉，重申恶人终生惊恐不安的教条。' },
+  { chapter: 16, verseStart: 1, verseEnd: 22, label: '伯 16:1–22 · “我的见证人在天上”', text: '约伯绝望呼喊天上必有中保见证人为他申冤，痛斥三友无情定罪。' },
+  { chapter: 17, verseStart: 1, verseEnd: 16, label: '伯 17:1–16 · 约伯在绝境中盼望坟墓安息', text: '约伯哀叹盼望破灭，但仍坚称“义人要持守所行的道，手洁的人要力上加力”。' },
+  { chapter: 18, verseStart: 1, verseEnd: 21, label: '伯 18:1–21 · 比勒达二言：冷酷描绘恶人灭亡', text: '比勒达无视约伯苦情，大篇幅渲染恶人灯熄、子孙断绝的恐怖结局。' },
+  { chapter: 19, verseStart: 1, verseEnd: 29, label: '伯 19:1–29 · “我知道我的救赎主活着！”', text: '众叛亲离绝境中约伯爆发出惊天宣言：救赎主末了必站在地上，我必在肉体之外得见神！' },
+  { chapter: 20, verseStart: 1, verseEnd: 29, label: '伯 20:1–29 · 琐法二言：重申恶人喜乐短暂', text: '琐法再次挥舞机械因果大棒，坚称恶人吞财必呕吐归还。' },
+  { chapter: 21, verseStart: 1, verseEnd: 34, label: '伯 21:1–34 · 约伯直面恶人享寿亨通之现实', text: '约伯列举恶人一生平安享福善终的铁证，指出神的审判并非即刻现世兑现。' },
+  { chapter: 22, verseStart: 1, verseEnd: 30, label: '伯 22:1–30 · 以利法三言：虚构重罪诬陷约伯', text: '为自圆其说，以利法彻底失去底线，竟捏造约伯犯下欺压贫弱大罪。' },
+  { chapter: 23, verseStart: 1, verseEnd: 17, label: '伯 23:1–17 · “祂试炼我之后，我必如精金”', text: '约伯虽觉四处寻不见神，仍以无比信心宣告经过试炼必如精金显明。' },
+  { chapter: 24, verseStart: 1, verseEnd: 25, label: '伯 24:1–25 · 约伯列举世间充斥不公与压迫', text: '约伯指出弱者屡遭强权践踏却似乎未见即时公义，直击人类苦难永恒难题。' },
+  { chapter: 25, verseStart: 1, verseEnd: 6, label: '伯 25:1–6 · 比勒达简短终言：神至尊人如虫', text: '比勒达仅用六节感叹神威严与人污秽如虫，宣告三友辩论彻底败阵。' },
+  { chapter: 26, verseStart: 1, verseEnd: 14, label: '伯 26:1–14 · 约伯赞叹神宇宙创造大能', text: '约伯接续描绘神悬地于虚空、约束风云海洋之无穷威能。' },
+  { chapter: 27, verseStart: 1, verseEnd: 23, label: '伯 27:1–23 · 约伯坚誓死守义行绝不伪证', text: '约伯起誓绝不承认朋友强加的罪名，坚定持守良心纯洁至死。' },
+  { chapter: 28, verseStart: 1, verseEnd: 28, label: '伯 28:1–28 · 智慧赞歌：人能掘矿却难寻智慧', text: '全书最具诗意插曲：人类虽能开采极深金银宝石，唯独敬畏主方是真智慧源头！' },
+  { chapter: 29, verseStart: 1, verseEnd: 25, label: '伯 29:1–25 · 约伯追忆昔日尊荣与行善岁月', text: '约伯深情回顾从前蒙神护佑、扶危济困、受全城敬重之辉煌日子。' },
+  { chapter: 30, verseStart: 1, verseEnd: 31, label: '伯 30:1–31 · 约伯惨遭嘲弄弃绝与身心痛楚', text: '如今却连卑贱者都嗤笑唾弃他，呼求神却 似乎沉默不答。' },
+  { chapter: 31, verseStart: 1, verseEnd: 40, label: '伯 31:1–40 · 约伯清白誓愿与最终陈词', text: '约伯以十余项“我若……”自我咒诅誓愿，证明自己道德清白并等待神亲签答辩。' },
+  { chapter: 32, verseStart: 1, verseEnd: 22, label: '伯 32:1–22 · 青年以利户打破沉默挺身而出', text: '年轻人以利户因敬畏长者隐忍至今，终按捺不住指出三友无力驳倒且约伯自义过度。' },
+  { chapter: 33, verseStart: 1, verseEnd: 33, label: '伯 33:1–33 · 以利户：神借梦境与苦难挽回人', text: '以利户指出神透过异梦与身体管教唤人警醒，恩慈救赎人类脱离灭亡。' },
+  { chapter: 34, verseStart: 1, verseEnd: 37, label: '伯 34:1–37 · 以利户：捍卫全能者绝不屈枉公义', text: '以利户提醒约伯勿在痛苦中控诉神不公，全地之主永不偏袒强权或辜负正直。' },
+  { chapter: 35, verseStart: 1, verseEnd: 16, label: '伯 35:1–16 · 以利户：人的善恶不能增减神荣耀', text: '以利户指出切莫因神暂未作答就妄言神不眷顾，当谦卑信靠等候祂的作为。' },
+  { chapter: 36, verseStart: 1, verseEnd: 33, label: '伯 36:1–33 · 以利户：苦难是唤醒人的号角', text: '以利户高举神至高恩典，指出神常借困苦救拔人脱离骄傲与自满。' },
+  { chapter: 37, verseStart: 1, verseEnd: 24, label: '伯 37:1–24 · 以利户颂赞雷电冰雪神威', text: '以利户描绘神掌管雷霆闪电与四季霜雪之威严，引导众人静候耶和华现身！' },
+  { chapter: 38, verseStart: 1, verseEnd: 41, label: '伯 38:1–41 · 耶和华在旋风中震撼发问', text: '神不直接解释苦难原因，而是以宇宙浩瀚受造奇观令约伯重新仰望无限创造主。' },
+  { chapter: 39, verseStart: 1, verseEnd: 30, label: '伯 39:1–30 · 神问询野山羊、驼鸟与战马飞鹰', text: '连人类无法驯服之野兽飞禽皆蒙神精准照料，人类岂能怀疑全知主之护理？' },
+  { chapter: 40, verseStart: 1, verseEnd: 24, label: '伯 40:1–24 · 约伯捂口静默与“河马”奇观', text: '面对神二轮旋风问询，约伯谦卑捂口不再争辩；神以巨兽比希摩特彰显至高主权。' },
+  { chapter: 41, verseStart: 1, verseEnd: 34, label: '伯 41:1–34 · 神问询鳄鱼“利维坦”无匹威势', text: '神以无敌海怪利维坦终结人类骄傲幻想，宣告宇宙万物皆归祂完全主权掌控。' },
+  { chapter: 42, verseStart: 1, verseEnd: 17, label: '伯 42:1–17 · “从前风闻有你，现在亲眼看见你”', text: '约伯彻底悔改降服在神恩荣光中；神责三友却悦纳约伯代祷，赐他加倍产业与平安！' },
+]
+
+export const verseNotes: Record<string, string> = {}
+
+export default data

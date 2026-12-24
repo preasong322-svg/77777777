@@ -1,0 +1,127 @@
+import { QaEntry } from './types'
+
+export const QA_BANK: QaEntry[] = [
+  {
+    id: 'how-to-be-saved',
+    category: '救恩与福音',
+    question: '一个人怎样才能真正得救？',
+    answer: '圣经说：“你若口里认耶稣为主，心里信神叫祂从死里复活，就必得救。”（罗 10:9）得救并不是靠积攒功德、守完规矩或捐款换来的，而是承认自己的罪与无力自救，凭信心接受主耶稣在十字架上为我们完成的替代救赎。得救后，圣灵会渐渐引导我们活出感恩与圣洁的生命。',
+    scriptures: [
+      { ref: '约 3:16', bookCode: 'JHN', chapter: 3, verse: 16 },
+      { ref: '罗 10:9', bookCode: 'ROM', chapter: 10, verse: 9 },
+      { ref: '弗 2:8–9', bookCode: 'EPH', chapter: 2, verse: 8 },
+    ],
+    keywords: ['得救', '救恩', '信耶稣', '悔改', '永生', '上天堂', '福音'],
+    sources: '《罗马书》；John Stott《基本基督教》',
+  },
+  {
+    id: 'how-to-pray',
+    category: '灵修与生活',
+    question: '不知道怎么祷告，应该从哪里开始？',
+    answer: '祷告就是像孩子跟慈爱的天父说话，不需要华丽辞藻。可以用经典的 ACTS 四步法轻松开始：① A（Adoration 赞美）：感谢赞美神的属性；② C（Confession 认罪）：坦诚承认今天软弱的地方并领受赦免；③ T（Thanksgiving 感恩）：数算今天的小恩典；④ S（Supplication 祈求）：为自己、家人与需要的人代祷。也可以直接用耶稣教导的“主祷文”（太 6:9–13）。',
+    scriptures: [
+      { ref: '太 6:9–13', bookCode: 'MAT', chapter: 6, verse: 9 },
+      { ref: '腓 4:6–7', bookCode: 'PHP', chapter: 4, verse: 6 },
+    ],
+    keywords: ['祷告', '祈祷', '主祷文', '怎么祷告', '灵修'],
+    sources: 'Tim Keller《祷告》；ESV Study Bible',
+  },
+  {
+    id: 'why-suffering',
+    category: '常见疑惑',
+    question: '如果神是慈爱全能的，为什么还会有苦难？',
+    answer: '这是一个跨越古今的深刻问题。圣经诚实面对苦难而不回避：① 苦难源自罪进入世界后的破碎（创 3 章），神原本创造的世界是“甚好”的；② 神并非冷眼旁观——祂亲自在耶稣基督里走进人类最深的痛苦与十字架（赛 53:3）；③ 在基督里，神能使苦难效力，塑造我们的韧性与怜悯（罗 5:3–5；8:28）；④ 终有一天主再来时，祂将亲手擦去一切眼泪（启 21:4）。',
+    scriptures: [
+      { ref: '罗 8:28', bookCode: 'ROM', chapter: 8, verse: 28 },
+      { ref: '启 21:4', bookCode: 'REV', chapter: 21, verse: 4 },
+      { ref: '诗 34:18', bookCode: 'PSA', chapter: 34, verse: 18 },
+    ],
+    keywords: ['苦难', '痛苦', '为什么', '不公平', '生病', '灾祸', '悲伤'],
+    sources: 'Tim Keller《走过苦难》；C. S. Lewis《痛苦的奥秘》',
+  },
+  {
+    id: 'read-bible-order',
+    category: '读经指南',
+    question: '第一次读圣经，建议按什么顺序开始？',
+    answer: '建议先从新约的《约翰福音》开始（清晰认识耶稣是谁、为何而来），接着读《路加福音》和《使徒行传》（连贯了解耶稣生平与早期教会），再读《罗马书》（系统理解福音真理）与《诗篇》《箴言》（每天灵修安慰与智慧）。之后就可以循序渐进通读创世记到启示录的全本 66 卷！',
+    scriptures: [
+      { ref: '约 20:31', bookCode: 'JHN', chapter: 20, verse: 31 },
+      { ref: '书 1:8', bookCode: 'JOS', chapter: 1, verse: 8 },
+    ],
+    keywords: ['读经', '顺序', '入门', '新人', '怎么读', '第一次'],
+    sources: '《圣经研读导论》',
+  },
+  {
+    id: 'ot-vs-nt',
+    category: '读经指南',
+    question: '旧约和新约是什么关系？',
+    answer: '奥古斯丁曾精辟总结：“新约隐藏在旧约之中，旧约在新约中得以显明。”旧约 39 卷用创造、律法、献祭与先知预言铺陈人类为何需要救主；新约 27 卷则宣告主耶稣基督已经道成肉身，完全成全了律法与先知（太 5:17），开启了恩典的新约。两约合起来是一部完整的救赎交响乐。',
+    scriptures: [
+      { ref: '太 5:17', bookCode: 'MAT', chapter: 5, verse: 17 },
+      { ref: '路 24:27', bookCode: 'LUK', chapter: 24, verse: 27 },
+    ],
+    keywords: ['旧约', '新约', '关系', '律法', '恩典', '66卷'],
+    sources: 'Graeme Goldsworthy《圣经神学导论》',
+  },
+  {
+    id: 'trinity-explain',
+    category: '核心教义',
+    question: '三位一体怎么理解才不容易陷入异端？',
+    answer: '避免两个极端即可：① 不要把神说成“三个独立的神”（三神论）；② 不要说神“有时扮成父、有时扮成子、有时扮成灵”（形态论）。正统信仰坚守：一位独一真神（同一本质），永恒地以圣父、圣子、圣灵三个不同的位格存在并彼此相爱。任何地上比喻（如水/冰/气）都有局限，因此最稳妥的理解就是紧扣圣经经文与尼西亚信经。',
+    scriptures: [
+      { ref: '太 3:16–17', bookCode: 'MAT', chapter: 3, verse: 16 },
+      { ref: '林后 13:14', bookCode: '2CO', chapter: 13, verse: 14 },
+    ],
+    keywords: ['三位一体', '三神论', '形态论', '异端', '圣父圣子圣灵'],
+    sources: '尼西亚信经；Fred Sanders《深邃的奥秘》',
+  },
+  {
+    id: 'lose-salvation',
+    category: '核心教义',
+    question: '信主以后还会不会失去救恩？',
+    answer: '正统福音派各传统侧重略有不同，但都共同强调两件事：① 真正的得救者必在主保守中结出坚忍的信心与顺服（约 10:28–29：“谁也不能从我手里把他们夺去”）；② 救恩的稳固从来不是放纵犯罪的借口（罗 6:1–2），圣经也温柔警醒我们要天天警醒亲近主、持守信心到底。',
+    scriptures: [
+      { ref: '约 10:28–29', bookCode: 'JHN', chapter: 10, verse: 28 },
+      { ref: '腓 1:6', bookCode: 'PHP', chapter: 1, verse: 6 },
+    ],
+    keywords: ['失去救恩', '一次得救', '稳固', '软弱', '跌倒', '犯罪'],
+    sources: 'ESV Study Bible；Wayne Grudem《系统神学》',
+  },
+  {
+    id: 'baptism-meaning',
+    category: '教会与圣礼',
+    question: '为什么要受洗？不受洗能不能得救？',
+    answer: '得救是因信称义（如十字架上悔改的强盗并未受洗，耶稣仍应许他“今日同我在乐园里”，路 23:43）。但受洗是主耶稣亲自吩咐的荣耀记号与顺服步骤（太 28:19），公开见证自己与基督同死同复活、正式归入祂的教会大家庭。',
+    scriptures: [
+      { ref: '太 28:19', bookCode: 'MAT', chapter: 28, verse: 19 },
+      { ref: '罗 6:4', bookCode: 'ROM', chapter: 6, verse: 4 },
+      { ref: '路 23:43', bookCode: 'LUK', chapter: 23, verse: 43 },
+    ],
+    keywords: ['受洗', '洗礼', '教会', '强盗', '必须'],
+    sources: '《圣经神学辞典》；Mark Dever《健康教会》',
+  },
+  {
+    id: 'forgive-others',
+    category: '灵修与生活',
+    question: '被别人深深伤害过，真的必须饶恕吗？',
+    answer: '圣经说：“你们要彼此仁慈，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样。”（弗 4:32）饶恕并不是假装伤害没发生，也不是纵容对方继续作恶，更不是取消必要的安全边界；饶恕是把“讨回公道和报复的权利”交在公义慈爱的天父手里，从而释放自己不再被苦毒捆绑。',
+    scriptures: [
+      { ref: '弗 4:32', bookCode: 'EPH', chapter: 4, verse: 32 },
+      { ref: '罗 12:19', bookCode: 'ROM', chapter: 12, verse: 19 },
+    ],
+    keywords: ['饶恕', '原谅', '伤害', '委屈', '苦毒', '关系'],
+    sources: 'Tim Keller《饶恕》',
+  },
+  {
+    id: 'discern-heresy',
+    category: '常见疑惑',
+    question: '如何分辨正统福音与异端邪教？',
+    answer: '可以用“四个核心试金石”快速查验：① 对圣经：是否把圣经当作唯一最高权威（而非另立“新经书”或某领袖语录）？② 对耶稣：是否承认耶稣是完全的神与完全的人、唯一的救主？③ 对救恩：是否坚守唯独恩典、因信称义（而非靠金钱奉献或特殊仪式换救恩）？④ 对教会：是否鼓励查考圣经、彼此问责（而非制造秘密控制与人身崇拜）？',
+    scriptures: [
+      { ref: '约一 4:1', bookCode: '1JN', chapter: 4, verse: 1 },
+      { ref: '加 1:8', bookCode: 'GAL', chapter: 1, verse: 8 },
+    ],
+    keywords: ['异端', '邪教', '分辨', '假先知', '正统'],
+    sources: 'Walter Martin《异端的国度》；《使徒信经》',
+  },
+]
